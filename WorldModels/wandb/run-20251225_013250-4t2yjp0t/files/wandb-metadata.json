@@ -1,0 +1,24 @@
+{
+  "os": "Windows-11-10.0.26200-SP0",
+  "python": "CPython 3.13.1",
+  "startedAt": "2025-12-24T23:32:50.914332Z",
+  "program": "C:\\Users\\salma\\Desktop\\RL\\Assignment5\\train_cma_finetune.py",
+  "codePath": "train_cma_finetune.py",
+  "codePathLocal": "train_cma_finetune.py",
+  "email": "salma.elhosseiny03@eng-st.cu.edu.eg",
+  "root": "C:\\Users\\salma\\Desktop\\RL\\Assignment5",
+  "host": "Salma_Nasser",
+  "executable": "C:\\Python313\\python.exe",
+  "cpu_count": 10,
+  "cpu_count_logical": 12,
+  "disk": {
+    "/": {
+      "total": "486788820992",
+      "used": "383942459392"
+    }
+  },
+  "memory": {
+    "total": "16849293312"
+  },
+  "writerId": "yk22h9sl6bxz8t8uv1sksf0ra3cwtjyt"
+}

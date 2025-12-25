@@ -1,0 +1,21 @@
+2025-12-25 01:32:50,917 INFO    MainThread:8336 [wandb_setup.py:_flush():81] Current SDK version is 0.22.3
+2025-12-25 01:32:50,918 INFO    MainThread:8336 [wandb_setup.py:_flush():81] Configure stats pid to 8336
+2025-12-25 01:32:50,918 INFO    MainThread:8336 [wandb_setup.py:_flush():81] Loading settings from C:\Users\salma\.config\wandb\settings
+2025-12-25 01:32:50,918 INFO    MainThread:8336 [wandb_setup.py:_flush():81] Loading settings from C:\Users\salma\Desktop\RL\Assignment5\wandb\settings
+2025-12-25 01:32:50,918 INFO    MainThread:8336 [wandb_setup.py:_flush():81] Loading settings from environment variables
+2025-12-25 01:32:50,918 INFO    MainThread:8336 [wandb_init.py:setup_run_log_directory():706] Logging user logs to C:\Users\salma\Desktop\RL\Assignment5\wandb\run-20251225_013250-4t2yjp0t\logs\debug.log
+2025-12-25 01:32:50,918 INFO    MainThread:8336 [wandb_init.py:setup_run_log_directory():707] Logging internal logs to C:\Users\salma\Desktop\RL\Assignment5\wandb\run-20251225_013250-4t2yjp0t\logs\debug-internal.log
+2025-12-25 01:32:50,918 INFO    MainThread:8336 [wandb_init.py:init():833] calling init triggers
+2025-12-25 01:32:50,918 INFO    MainThread:8336 [wandb_init.py:init():838] wandb.init called with sweep_config: {}
+config: {'type': 'fine-tuning', 'sigma': 0.05, '_wandb': {}}
+2025-12-25 01:32:50,919 INFO    MainThread:8336 [wandb_init.py:init():881] starting backend
+2025-12-25 01:32:53,158 INFO    MainThread:8336 [wandb_init.py:init():884] sending inform_init request
+2025-12-25 01:32:53,211 INFO    MainThread:8336 [wandb_init.py:init():892] backend started and connected
+2025-12-25 01:32:53,212 INFO    MainThread:8336 [wandb_init.py:init():962] updated telemetry
+2025-12-25 01:32:53,214 INFO    MainThread:8336 [wandb_init.py:init():986] communicating run to backend with 90.0 second timeout
+2025-12-25 01:32:54,126 INFO    MainThread:8336 [wandb_init.py:init():1033] starting run threads in backend
+2025-12-25 01:32:54,197 INFO    MainThread:8336 [wandb_run.py:_console_start():2506] atexit reg
+2025-12-25 01:32:54,197 INFO    MainThread:8336 [wandb_run.py:_redirect():2354] redirect: wrap_raw
+2025-12-25 01:32:54,197 INFO    MainThread:8336 [wandb_run.py:_redirect():2423] Wrapping output streams.
+2025-12-25 01:32:54,197 INFO    MainThread:8336 [wandb_run.py:_redirect():2446] Redirects installed.
+2025-12-25 01:32:54,202 INFO    MainThread:8336 [wandb_init.py:init():1073] run started, returning control to user process

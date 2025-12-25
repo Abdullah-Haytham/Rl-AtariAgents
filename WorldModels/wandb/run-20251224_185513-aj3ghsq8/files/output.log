@@ -1,0 +1,57 @@
+(48_w,96)-aCMA-ES (mu_w=25.9,w_1=8%) in dimension 1156 (seed=42, Wed Dec 24 18:55:17 2025)
+Gen 1: Best=160.0 (NEW RECORD!)
+Gen 2: Best=180.0 (NEW RECORD!)
+Gen 3: Best=380.0 (NEW RECORD!)
+Gen 4: Best=310.0, Mean=85.0
+Gen 5: Best=315.0, Mean=103.8
+Gen 6: Best=320.0, Mean=93.3
+Gen 7: Best=380.0, Mean=96.9
+Gen 8: Best=380.0, Mean=110.3
+Gen 9: Best=380.0, Mean=111.0
+Gen 10: Best=410.0 (NEW RECORD!)
+Gen 11: Best=410.0, Mean=121.4
+Gen 12: Best=380.0, Mean=113.8
+Gen 13: Best=355.0, Mean=124.9
+Gen 14: Best=380.0, Mean=135.2
+Gen 15: Best=365.0, Mean=147.6
+Gen 16: Best=355.0, Mean=156.1
+Gen 17: Best=380.0, Mean=155.7
+Gen 18: Best=410.0, Mean=159.5
+Gen 19: Best=385.0, Mean=168.2
+Gen 20: Best=380.0, Mean=171.1
+Gen 21: Best=410.0, Mean=183.8
+Gen 22: Best=380.0, Mean=175.7
+Gen 23: Best=385.0, Mean=160.8
+Gen 24: Best=410.0, Mean=164.1
+Gen 25: Best=410.0, Mean=155.2
+Gen 26: Best=410.0, Mean=168.9
+Gen 27: Best=410.0, Mean=159.3
+Gen 28: Best=410.0, Mean=175.3
+Gen 29: Best=380.0, Mean=165.4
+Gen 30: Best=410.0, Mean=176.8
+Gen 31: Best=410.0, Mean=161.4
+Gen 32: Best=380.0, Mean=178.9
+Gen 33: Best=410.0, Mean=173.4
+Gen 34: Best=410.0, Mean=158.9
+Gen 35: Best=410.0, Mean=167.2
+Gen 36: Best=410.0, Mean=179.8
+Gen 37: Best=410.0, Mean=160.8
+Gen 38: Best=385.0, Mean=160.1
+Gen 39: Best=385.0, Mean=163.2
+Gen 40: Best=410.0, Mean=151.0
+Gen 41: Best=355.0, Mean=168.9
+Gen 42: Best=410.0, Mean=173.6
+Gen 43: Best=380.0, Mean=167.0
+Gen 44: Best=410.0, Mean=170.3
+Gen 45: Best=410.0, Mean=177.7
+Gen 46: Best=410.0, Mean=169.1
+Gen 47: Best=410.0, Mean=175.4
+Gen 48: Best=380.0, Mean=165.2
+Gen 49: Best=380.0, Mean=164.2
+Gen 50: Best=410.0, Mean=172.8
+Gen 51: Best=410.0, Mean=175.3
+Gen 52: Best=410.0, Mean=180.5
+Gen 53: Best=410.0, Mean=172.9
+Gen 54: Best=380.0, Mean=171.1
+Gen 55: Best=410.0, Mean=188.9
+Gen 56: Best=380.0, Mean=172.5

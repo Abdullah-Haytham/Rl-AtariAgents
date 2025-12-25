@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "C:\Users\salma\Desktop\RL\Assignment5\train_cma_finetune.py", line 193, in <module>
+    train_finetune()
+    ~~~~~~~~~~~~~~^^
+  File "C:\Users\salma\Desktop\RL\Assignment5\train_cma_finetune.py", line 138, in train_finetune
+    temp_controller = Controller(LATENT_DIM, HIDDEN_SIZE, ACTION_DIM).to(DEVICE)
+                      ^^^^^^^^^^
+NameError: name 'Controller' is not defined

@@ -1,0 +1,9 @@
+{"time":"2025-12-25T01:32:53.2127722+02:00","level":"INFO","msg":"stream: starting","core version":"0.22.3"}
+{"time":"2025-12-25T01:32:53.6138233+02:00","level":"INFO","msg":"stream: created new stream","id":"4t2yjp0t"}
+{"time":"2025-12-25T01:32:53.6138233+02:00","level":"INFO","msg":"handler: started","stream_id":"4t2yjp0t"}
+{"time":"2025-12-25T01:32:53.6164698+02:00","level":"INFO","msg":"stream: started","id":"4t2yjp0t"}
+{"time":"2025-12-25T01:32:53.6170638+02:00","level":"INFO","msg":"writer: started","stream_id":"4t2yjp0t"}
+{"time":"2025-12-25T01:32:53.6170638+02:00","level":"INFO","msg":"sender: started","stream_id":"4t2yjp0t"}
+{"time":"2025-12-25T02:10:01.2689715+02:00","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/files/salma_elhosseiny-cairo-university/world-models-spaceinvaders/4t2yjp0t/file_stream\": dial tcp 35.186.228.49:443: connectex: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond."}
+{"time":"2025-12-25T02:10:01.9566505+02:00","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/graphql\": read tcp 192.168.1.38:59291->35.186.228.49:443: wsarecv: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond."}
+{"time":"2025-12-25T03:01:05.0623848+02:00","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/files/salma_elhosseiny-cairo-university/world-models-spaceinvaders/4t2yjp0t/file_stream\": dial tcp: lookup api.wandb.ai: no such host"}

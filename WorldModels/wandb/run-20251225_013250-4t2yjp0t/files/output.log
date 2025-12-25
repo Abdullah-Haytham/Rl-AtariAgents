@@ -1,0 +1,19 @@
+✅ Base Model Loaded Successfully.
+(48_w,96)-aCMA-ES (mu_w=25.9,w_1=8%) in dimension 1156 (seed=42, Thu Dec 25 01:32:54 2025)
+Gen 1: 🚀 NEW RECORD! 445.0 (Was 445.0)
+Gen 2: Best=440.0, Mean=214.8
+Gen 3: Best=440.0, Mean=226.9
+Gen 4: 🚀 NEW RECORD! 455.0 (Was 455.0)
+Gen 5: Best=450.0, Mean=232.5
+Gen 6: 🚀 NEW RECORD! 460.0 (Was 460.0)
+Gen 7: Best=455.0, Mean=233.1
+Gen 8: 🚀 NEW RECORD! 470.0 (Was 470.0)
+Gen 9: Best=425.0, Mean=246.7
+Gen 10: Best=440.0, Mean=214.2
+Gen 11: Best=470.0, Mean=263.6
+Gen 12: Best=440.0, Mean=241.2
+Gen 13: Best=455.0, Mean=235.2
+Gen 14: Best=440.0, Mean=249.3
+Gen 15: Best=455.0, Mean=238.4
+Gen 16: Best=445.0, Mean=236.0
+Gen 17: Best=440.0, Mean=211.0
